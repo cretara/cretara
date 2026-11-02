@@ -1,7 +1,7 @@
 # Hi, I'm Pier Daniele Cretara! 👋
 
-I'm a Software Engineer, Team Leader, and Cloud Solution Architect with over 189 years of experience as a full-stack engineer, architect, and developer. 
-I'm specialized in building scalable web and mobile applications for public administrations and medium- to large-sized businesses. Welcome to my GitHub profile!
+I'm a Software Engineer, Team Leader, and Cloud Solution Architect with over 19 years of experience as a full-stack engineer, architect, and developer. 
+I specialize in building scalable web and mobile applications for public administrations and medium- to large-sized businesses. Welcome to my GitHub profile!
 
 # 🚀 Preferred Technologies & Tools
 
@@ -80,14 +80,11 @@ I'm specialized in building scalable web and mobile applications for public admi
 
 # 💼 About Me
 
-I have more than 18 years of experience as a full-stack engineer, architect, and developer. Throughout my career, I've taken on challenging projects that have tested my creativity, team-building, [...]
+I have 19+ years of experience as a full-stack engineer, architect, and developer. Throughout my career, I've taken on challenging projects that have tested my creativity, team-building, [...]
 
 # 🌐 Portfolio
 [Cretara.dev portfolio site](https://cretara.dev)
 
-# 📊 GitHub Stats
-
-![YourName's GitHub stats](https://github-readme-stats.vercel.app/api?username=cretara&show_icons=true&theme=default)
 
 # 📫 Let's Connect
 
@@ -95,7 +92,7 @@ I have more than 18 years of experience as a full-stack engineer, architect, and
 - **LinkedIn:** [Pier Daniele Cretara LinkedIn](https://www.linkedin.com/in/pier-daniele-cretara/)
 - **Twitter:** [@cretaradev](https://x.com/cretaradev)
 
-# ⚡ About myself
+# ⚡ About me
 - I love exploring and implementing new cloud technologies.
 - I'm open to new programming languages and techniques.
 - I'm part of the Italian Angular community: I participated in writing and reviewing Angular books for this community!
