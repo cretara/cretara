@@ -1,6 +1,6 @@
 # Hi, I'm Pier Daniele Cretara! 👋
 
-**Senior Software Developer · Java Full Stack · Cloud Architect** — based in Turin, Italy.
+**Senior Software Developer · Java Full Stack · Cloud Architect**.
 
 I'm a Software Engineer, Team Leader, and Cloud Solution Architect with over 19 years of experience as a full-stack engineer, architect, and developer.
 I specialize in building scalable web and mobile applications for public administrations and medium- to large-sized businesses. Welcome to my GitHub profile!
@@ -296,7 +296,7 @@ My background as a system administrator also gives me a solid understanding of d
 - **LinkedIn:** [Pier Daniele Cretara LinkedIn](https://www.linkedin.com/in/pier-daniele-cretara/)
 - **Twitter:** [@cretaradev](https://x.com/cretaradev)
 
-# ⚡ Fun facts
+# ⚡ About me
 - I love exploring and implementing new cloud technologies.
 - I'm open to new programming languages and techniques.
 - I'm part of the Italian Angular community: I participated in writing and reviewing Angular books for this community!
