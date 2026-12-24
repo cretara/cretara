@@ -114,7 +114,7 @@ I specialize in building scalable web and mobile applications for public adminis
 [![Firebird](https://img.shields.io/badge/Firebird-EE4000?logo=firebird&logoColor=white&style=for-the-badge)](https://firebirdsql.org/)
 [![H2](https://img.shields.io/badge/H2-0066B8?style=for-the-badge)](https://www.h2database.com/)
 
-**Data engineering & analytics**
+# 📊 Data engineering & analytics
 
 [![Amazon Athena](https://img.shields.io/badge/Amazon%20Athena-8C4FFF?logo=amazonwebservices&logoColor=white&style=for-the-badge)](https://aws.amazon.com/athena/)
 [![AWS Glue](https://img.shields.io/badge/AWS%20Glue-8C4FFF?logo=amazonwebservices&logoColor=white&style=for-the-badge)](https://aws.amazon.com/glue/)
@@ -283,7 +283,7 @@ I specialize in building scalable web and mobile applications for public adminis
 
 As a full-stack engineer and cloud architect with 19+ years of experience, I've spent over a decade designing, developing from scratch and integrating projects in the public sector, specifically with the Abruzzo and Veneto Regions — covering healthcare, the environment, commerce and elections. In the last 8 years I've also built mobile apps in the healthcare sector (especially pediatrics) and delivered solutions for the financial and recruiting sectors.
 
-Today I design, develop, test and maintain end-to-end web applications on AWS that support the assessment and evaluation of autonomous driving systems, combining frontend and backend development with architectural leadership to deliver scalable, high-performance solutions.
+Today I design, develop, test, and maintain end-to-end web applications on AWS that support the assessment and evaluation of autonomous driving systems, combining frontend and backend development with architectural leadership to deliver scalable, high-performance solutions.
 
 My background as a system administrator also gives me a solid understanding of data center infrastructure, ensuring reliable and secure service delivery.
 
