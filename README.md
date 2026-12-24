@@ -52,7 +52,7 @@ I specialize in building scalable web and mobile applications for public adminis
 
 # 📚 Frameworks & Libraries
 
-## Java / Backend
+## ☕ Java / Backend
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white&style=for-the-badge)](https://spring.io/projects/spring-boot)
 [![Spring Framework](https://img.shields.io/badge/Spring%20Framework-6DB33F?logo=spring&logoColor=white&style=for-the-badge)](https://spring.io/projects/spring-framework)
 [![Spring MVC](https://img.shields.io/badge/Spring%20MVC-6DB33F?logo=spring&logoColor=white&style=for-the-badge)]()
@@ -70,7 +70,7 @@ I specialize in building scalable web and mobile applications for public adminis
 [![JSP](https://img.shields.io/badge/JSP-E34F26?logo=openjdk&logoColor=white&style=for-the-badge)]()
 [![J2EE](https://img.shields.io/badge/J2EE-007396?logo=openjdk&logoColor=white&style=for-the-badge)]()
 
-## Frontend
+## 🎨 Frontend
 [![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=for-the-badge)](https://react.dev/)
 [![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white&style=for-the-badge)](https://angular.dev/)
 [![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?logo=reactivex&logoColor=white&style=for-the-badge)](https://ngrx.io/)
@@ -81,18 +81,18 @@ I specialize in building scalable web and mobile applications for public adminis
 [![YUI](https://img.shields.io/badge/YUI-4285F4?style=for-the-badge)]()
 [![AJAX](https://img.shields.io/badge/AJAX-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)]()
 
-## Mobile
+## 📱 Mobile
 [![Ionic](https://img.shields.io/badge/Ionic-3880FF?logo=ionic&logoColor=white&style=for-the-badge)](https://ionicframework.com/)
 [![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?logo=capacitor&logoColor=white&style=for-the-badge)](https://capacitorjs.com/)
 [![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge)](https://developer.android.com/)
 [![Push Notifications](https://img.shields.io/badge/Push%20Notifications-FFCA28?logo=firebase&logoColor=black&style=for-the-badge)]()
 [![Google Maps](https://img.shields.io/badge/Google%20Maps%20API-4285F4?logo=googlemaps&logoColor=white&style=for-the-badge)](https://developers.google.com/maps)
 
-## .NET
+## 🧑‍💻 .NET
 [![.NET](https://img.shields.io/badge/.NET%20Framework-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)](https://dotnet.microsoft.com/)
 [![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)](https://dotnet.microsoft.com/apps/aspnet)
 
-## CMS, Portals & Content Platforms
+## 📝 CMS, Portals & Content Platforms
 [![Liferay](https://img.shields.io/badge/Liferay-0B63CE?logo=liferay&logoColor=white&style=for-the-badge)](https://www.liferay.com/)
 [![Alfresco](https://img.shields.io/badge/Alfresco-0C79BF?logo=alfresco&logoColor=white&style=for-the-badge)](https://www.alfresco.com/)
 [![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white&style=for-the-badge)](https://wordpress.org/)
@@ -115,7 +115,6 @@ I specialize in building scalable web and mobile applications for public adminis
 [![H2](https://img.shields.io/badge/H2-0066B8?style=for-the-badge)](https://www.h2database.com/)
 
 # 📊 Data engineering & analytics
-
 [![Amazon Athena](https://img.shields.io/badge/Amazon%20Athena-8C4FFF?logo=amazonwebservices&logoColor=white&style=for-the-badge)](https://aws.amazon.com/athena/)
 [![AWS Glue](https://img.shields.io/badge/AWS%20Glue-8C4FFF?logo=amazonwebservices&logoColor=white&style=for-the-badge)](https://aws.amazon.com/glue/)
 [![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?logo=apachespark&logoColor=white&style=for-the-badge)](https://spark.apache.org/)
@@ -123,7 +122,6 @@ I specialize in building scalable web and mobile applications for public adminis
 [![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white&style=for-the-badge)](https://www.rabbitmq.com/)
 [![Amazon Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?logo=amazonredshift&logoColor=white&style=for-the-badge)](https://aws.amazon.com/redshift/)
 [![Amazon QuickSight](https://img.shields.io/badge/Amazon%20QuickSight-8C4FFF?logo=amazonwebservices&logoColor=white&style=for-the-badge)](https://aws.amazon.com/quicksight/)
-
 ![Data Lakes](https://img.shields.io/badge/Data%20Lakes-1E88E5?style=for-the-badge&logo=amazons3&logoColor=white)
 ![Stream Processing](https://img.shields.io/badge/Stream%20Processing-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Data Warehouses](https://img.shields.io/badge/Data%20Warehouses-3F51B5?style=for-the-badge&logo=databricks&logoColor=white)
@@ -189,7 +187,6 @@ I specialize in building scalable web and mobile applications for public adminis
 [![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)](https://site.mockito.org/)
 [![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?logo=pytest&logoColor=white&style=for-the-badge)](https://pytest.org/)
 [![TestLink](https://img.shields.io/badge/TestLink-555555?style=for-the-badge)]()
-
 ![REST API Testing](https://img.shields.io/badge/REST%20API%20Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Automation QA](https://img.shields.io/badge/Automation%20QA-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Debugging](https://img.shields.io/badge/Debugging-E53935?style=for-the-badge&logo=codeigniter&logoColor=white)
@@ -198,7 +195,6 @@ I specialize in building scalable web and mobile applications for public adminis
 [![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white&style=for-the-badge)](https://claude.ai/)
 [![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white&style=for-the-badge)](https://github.com/features/copilot)
 [![Amazon SageMaker](https://img.shields.io/badge/SageMaker-01A88D?logo=amazonwebservices&logoColor=white&style=for-the-badge)](https://aws.amazon.com/sagemaker/)
-
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![AI Assisted Development](https://img.shields.io/badge/AI%20Assisted%20Development-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-8E44AD?style=for-the-badge&logo=openai&logoColor=white)
