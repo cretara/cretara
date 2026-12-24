@@ -1,6 +1,6 @@
 # Hi, I'm Pier Daniele Cretara! 👋
 
-**Senior Software Developer · Java Full Stack · Cloud Architect**.
+**AI Engineer · Senior Software Engineer · Cloud Architect**.
 
 I'm a Software Engineer, Team Leader, and Cloud Solution Architect with over 19 years of experience as a full-stack engineer, architect, and developer.
 I specialize in building scalable web and mobile applications for public administrations and medium- to large-sized businesses. Welcome to my GitHub profile!
